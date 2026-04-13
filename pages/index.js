@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import HeroBanner from "@/components/HeroBanner";
 import ProductCard from "@/components/ProductCard";
 import { PRODUCTS, CATEGORIES } from "@/data/products";
@@ -8,13 +8,19 @@ export default function ShopPage() {
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState("default");
 
-  let filtered = PRODUCTS.filter(p =>
-    (activeCategory === "All" || p.category === activeCategory) &&
-    p.name.toLowerCase().includes(search.toLowerCase())
-  );
-  if (sort === "low") filtered = [...filtered].sort((a, b) => a.price - b.price);
-  if (sort === "high") filtered = [...filtered].sort((a, b) => b.price - a.price);
-  if (sort === "rating") filtered = [...filtered].sort((a, b) => b.rating - a.rating);
+  const filtered = useMemo(() => {
+    const query = search.toLowerCase();
+    let result = PRODUCTS.filter(p =>
+      (activeCategory === "All" || p.category === activeCategory) &&
+      p.name.toLowerCase().includes(query)
+    );
+    
+    if (sort === "low") result.sort((a, b) => a.price - b.price);
+    else if (sort === "high") result.sort((a, b) => b.price - a.price);
+    else if (sort === "rating") result.sort((a, b) => b.rating - a.rating);
+    
+    return result;
+  }, [activeCategory, search, sort]);
 
   return (
     <div style={{ background: "#08080c", minHeight: "100vh" }}>
