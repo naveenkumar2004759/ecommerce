@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useState } from "react";
 import { useCart } from "@/contexts/CartContext";
 import Stars from "./Stars";
@@ -46,9 +47,20 @@ export default function ProductCard({ product }) {
           fontSize: 80,
         }}
       >
-        <span style={{ filter: "drop-shadow(0 8px 24px rgba(0,0,0,0.5))" }}>
-          {product.emoji}
-        </span>
+        {product.image ? (
+          <Image
+            src={product.image}
+            alt={product.name}
+            fill
+            priority={product.id === 1}
+            sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 25vw"
+            className="product-card__image"
+          />
+        ) : (
+          <span style={{ filter: "drop-shadow(0 8px 24px rgba(0,0,0,0.5))" }}>
+            {product.emoji}
+          </span>
+        )}
         {product.badge && (
           <span
             className="product-card__badge"

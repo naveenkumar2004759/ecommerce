@@ -34,4 +34,16 @@ export const PRODUCTS = [
 
 ];
 
+const { emoji: _removedEmoji, ...firstProduct } = PRODUCTS[0];
+PRODUCTS[0] = {
+  ...firstProduct,
+  image: "/Electronics.jpg",
+};
+
+const { emoji: _removedEmojiSecond, ...secondProduct } = PRODUCTS[1];
+PRODUCTS[1] = {
+  ...secondProduct,
+  image: "/Keychron Q1 Mechanical Keyboard.webp",
+};
+
 export const CATEGORIES = ["All", ...new Set(PRODUCTS.map((product) => product.category))];

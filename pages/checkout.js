@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useState } from "react";
 import { useCart } from "@/contexts/CartContext";
 import { useRouter } from "next/router";
@@ -68,14 +69,12 @@ export default function CheckoutPage() {
   if (placedOrder) {
     return (
       <div
-        className="checkout-success"
+        className="checkout-success screen-shell screen-shell--center"
         style={{
           background: "#08080c",
-          minHeight: "100vh",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          padding: 24,
         }}
       >
         <div className="checkout-success__card">
@@ -126,14 +125,12 @@ export default function CheckoutPage() {
   if (!hasItems) {
     return (
       <div
-        className="checkout-empty-state"
+        className="checkout-empty-state screen-shell screen-shell--center"
         style={{
           background: "#08080c",
-          minHeight: "100vh",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          padding: 24,
         }}
       >
         <div className="checkout-success__card">
@@ -391,7 +388,17 @@ export default function CheckoutPage() {
                     fontSize: 20,
                   }}
                 >
-                  {item.emoji}
+                  {item.image ? (
+                    <Image
+                      src={item.image}
+                      alt=""
+                      fill
+                      sizes="40px"
+                      className="checkout-summary__image"
+                    />
+                  ) : (
+                    item.emoji
+                  )}
                 </div>
                 <div className="checkout-summary__copy">
                   <p className="checkout-summary__name">{item.name}</p>

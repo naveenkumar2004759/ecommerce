@@ -30,7 +30,6 @@ export default function ShopPage() {
       className="shop-page"
       style={{
         background: "#050507",
-        minHeight: "100vh",
         color: "#fff",
         fontFamily: "'DM Sans', sans-serif",
       }}
@@ -106,7 +105,7 @@ export default function ShopPage() {
                 value={sort}
                 onChange={(event) => setSort(event.target.value)}
                 style={{
-                  background: "rgba(255,255,255,0.03)",
+                  background: "rgba(202, 110, 110, 0.03)",
                   fontFamily: "'DM Sans', sans-serif",
                   fontSize: 14,
                   color: "#fff",

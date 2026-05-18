@@ -14,7 +14,7 @@ export default function App({ Component, pageProps }) {
         ::-webkit-scrollbar { width: 4px; }
         ::-webkit-scrollbar-thumb { background: #374151; border-radius: 2px; }
       `}</style>
-      <div style={{ fontFamily: "'DM Sans', sans-serif", background: "#08080c", minHeight: "100vh", color: "#f9fafb" }}>
+      <div style={{ fontFamily: "'DM Sans', sans-serif", background: "#08080c", minHeight: "100dvh", color: "#f9fafb" }}>
         <Navbar />
         <Component {...pageProps} />
       </div>

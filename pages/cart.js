@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useCart } from "@/contexts/CartContext";
 import { useRouter } from "next/router";
 
@@ -10,15 +11,13 @@ export default function CartPage() {
   if (cart.length === 0) {
     return (
       <div
-        className="cart-empty-state"
+        className="cart-empty-state screen-shell screen-shell--center"
         style={{
           background: "#08080c",
-          minHeight: "100vh",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          padding: 24,
         }}
       >
         <div style={{ fontSize: 80, marginBottom: 16 }}>{"\u{1F6D2}"}</div>
@@ -78,7 +77,17 @@ export default function CartPage() {
                   fontSize: 34,
                 }}
               >
-                {item.emoji}
+                {item.image ? (
+                  <Image
+                    src={item.image}
+                    alt=""
+                    fill
+                    sizes="68px"
+                    className="cart-item__image"
+                  />
+                ) : (
+                  item.emoji
+                )}
               </div>
               <div className="cart-item__details">
                 <p className="cart-item__name">{item.name}</p>
