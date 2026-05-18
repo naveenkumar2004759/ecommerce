@@ -388,7 +388,7 @@ export default function CheckoutPage() {
                     fontSize: 20,
                   }}
                 >
-                  {item.image ? (
+                  {item.image && (
                     <Image
                       src={item.image}
                       alt=""
@@ -396,8 +396,6 @@ export default function CheckoutPage() {
                       sizes="40px"
                       className="checkout-summary__image"
                     />
-                  ) : (
-                    item.emoji
                   )}
                 </div>
                 <div className="checkout-summary__copy">

@@ -1,0 +1,18 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="92" y1="60" x2="708" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C1917"/>
+      <stop offset="1" stop-color="#92400E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#bg)"/>
+  <circle cx="612" cy="146" r="94" fill="#FBBF24" fill-opacity="0.18"/>
+  <circle cx="186" cy="458" r="124" fill="#FDE68A" fill-opacity="0.1"/>
+  <rect x="214" y="236" width="324" height="158" rx="28" fill="#F8FAFC"/>
+  <rect x="256" y="204" width="240" height="34" rx="17" fill="#E5E7EB"/>
+  <path d="M552 252C590 252 620 282 620 320C620 358 590 388 552 388" stroke="#F8FAFC" stroke-width="20" stroke-linecap="round"/>
+  <path d="M286 430H514" stroke="#78350F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M584 184L648 120" stroke="#F8FAFC" stroke-width="18" stroke-linecap="round"/>
+  <path d="M632 168L664 136" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round"/>
+  <text x="60" y="520" fill="#FEF3C7" font-family="Arial, sans-serif" font-size="52" font-weight="700">Kitchen</text>
+</svg>

@@ -77,7 +77,7 @@ export default function CartPage() {
                   fontSize: 34,
                 }}
               >
-                {item.image ? (
+                {item.image && (
                   <Image
                     src={item.image}
                     alt=""
@@ -85,8 +85,6 @@ export default function CartPage() {
                     sizes="68px"
                     className="cart-item__image"
                   />
-                ) : (
-                  item.emoji
                 )}
               </div>
               <div className="cart-item__details">
