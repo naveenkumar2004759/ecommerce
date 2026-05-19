@@ -47,7 +47,19 @@ const PRODUCT_IMAGE_OVERRIDES = {
   1: "/Electronics.jpg",
   2: "/Keychron Q1 Mechanical Keyboard.webp",
   3: "/Apple.jpg",
-   4: "/Electronics.jpg",
+  4: "/mouse.webp",
+  5: "/moniter.webp",
+  6: "/speaker.webp",
+  7: "/sweater.webp",
+  8: "/pant.webp",
+  9: "/oxford shirt.webp",
+  10: "/boots.webp",
+  11: "/watch.webp",
+  12: "/coffee set.webp",
+  13: "/knife.webp",
+  14: "/bamboo.webp",
+  15: "/bottle.jpg",
+  16: "/cast iron.webp",
 };
 
 PRODUCTS.forEach((product, index) => {
