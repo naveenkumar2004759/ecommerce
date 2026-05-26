@@ -1,3 +1,5 @@
+"use client";
+
 import { useMemo, useState } from "react";
 import HeroBanner from "@/components/HeroBanner";
 import ProductCard from "@/components/ProductCard";
@@ -34,11 +36,30 @@ export default function ShopPage() {
         fontFamily: "'DM Sans', sans-serif",
       }}
     >
+      <style dangerouslySetInnerHTML={{ __html: `
+        @keyframes slideUp {
+          from { opacity: 0; transform: translateY(30px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide-up {
+          animation: slideUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+          opacity: 0;
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .shop-stats__item {
+          transition: transform 0.3s ease;
+        }
+        .shop-stats__item:hover {
+          transform: translateY(-4px);
+        }
+      `}} />
       <HeroBanner setCategory={setActiveCategory} />
 
       <main className="shop-main">
         <div
-          className="shop-stats"
+          className="shop-stats animate-slide-up delay-100"
           style={{
             background: "rgba(20, 20, 30, 0.7)",
             backdropFilter: "blur(12px)",
@@ -62,7 +83,7 @@ export default function ShopPage() {
           ))}
         </div>
 
-        <div className="shop-filters">
+        <div className="shop-filters animate-slide-up delay-200">
           <div className="shop-filters__header">
             <h2 className="shop-filters__title">
               {activeCategory === "All"
@@ -129,7 +150,7 @@ export default function ShopPage() {
           </div>
         </div>
 
-        <div className="shop-results">
+        <div className="shop-results animate-slide-up delay-300">
           {filtered.length > 0 ? (
             <div className="products-grid">
               {filtered.map((product) => (
