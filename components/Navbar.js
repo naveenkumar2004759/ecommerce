@@ -14,7 +14,7 @@ export default function Navbar() {
         <div className="site-navbar__brand">
           <div className="site-navbar__logo-mark">{"\u25C6"}</div>
           <span className="site-navbar__brand-text">
-            NOVA<span style={{ color: "#a78bfa" }}>MART</span>
+            NOVA<span style={{ color: "#ebebeb" }}>MART</span>
           </span>
         </div>
       </Link>

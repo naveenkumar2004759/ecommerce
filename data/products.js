@@ -60,6 +60,24 @@ const PRODUCT_IMAGE_OVERRIDES = {
   14: "/bamboo.webp",
   15: "/bottle.jpg",
   16: "/cast iron.webp",
+  17: "/candle.jpg",
+  18: "/blanket.webp",
+  19: "/plant.jpg",
+  20: "/wall clock.webp",
+  21: "/diffuser.webp",
+  22: "/notebook.webp",
+  23: "/pen.webp",
+  24: "/desk.webp",
+  25: "/tape collection.webp",
+  26: "/serum.webp",
+  27: "/facial tool.webp",
+  28: "/brush.webp",
+  29: "/suncream.webp",
+  30: "/yoga mat.webp",
+  31: "/band set.webp",
+  32: "/water bootle.webp",
+
+
 };
 
 PRODUCTS.forEach((product, index) => {
