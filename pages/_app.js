@@ -1,6 +1,6 @@
 import "@/styles/globals.css";
 import { CartProvider } from "@/contexts/CartContext";
-import Navbar from "@/components/Navbar";
+import Header from "@/components/Header";
 
 export default function App({ Component, pageProps }) {
   return (
@@ -15,7 +15,7 @@ export default function App({ Component, pageProps }) {
         ::-webkit-scrollbar-thumb { background: #374151; border-radius: 2px; }
       `}</style>
       <div style={{ fontFamily: "'DM Sans', sans-serif", background: "#08080c", minHeight: "100dvh", color: "#f9fafb" }}>
-        <Navbar />
+        <Header />
         <Component {...pageProps} />
       </div>
     </CartProvider>

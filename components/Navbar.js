@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { useCart } from "@/contexts/CartContext";
-import { CATEGORIES } from "@/data/products";
 
 export default function Navbar() {
   const { count } = useCart();
@@ -18,20 +17,6 @@ export default function Navbar() {
           </span>
         </div>
       </Link>
-
-      <div className="site-navbar__links">
-        {CATEGORIES.slice(0, 5).map((cat) => (
-          <span
-            key={cat}
-            className="site-navbar__link"
-            onClick={() => {
-              if (!isShop) router.push("/");
-            }}
-          >
-            {cat}
-          </span>
-        ))}
-      </div>
 
       <div className="site-navbar__actions">
         {!isShop && (
